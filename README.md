@@ -242,6 +242,6 @@ Containerized interactive analytics workspace for exploring uploaded data with r
 
 I am especially interested in applied AI, retrieval, local inference, developer tools, media systems, and thoughtfully engineered product experiences.
 
-[Explore all repositories](https://github.com/the-geeky-couldron?tab=repositories) · [Open an issue](https://github.com/the-geeky-couldron/the-geeky-couldron/issues) · [Connect on X](https://x.com/AryaroopM)
+[Explore all repositories](https://github.com/the-geeky-couldron?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/aryaroop-majumder-a779691bb) · [Connect on X](https://x.com/AryaroopM)
 
 </div>
