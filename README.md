@@ -5,14 +5,16 @@
 ### AI systems engineer building local-first products, retrieval systems, and native experiences
 
 [![GitHub](https://img.shields.io/badge/GitHub-the--geeky--couldron-181717?style=for-the-badge&logo=github)](https://github.com/the-geeky-couldron)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/the-geeky-couldron/portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white)](https://the-geeky-couldron.github.io/portfolio/)
 [![X](https://img.shields.io/badge/@AryaroopM-Connect-000000?style=for-the-badge&logo=x)](https://x.com/AryaroopM)
+
+**Manager, Data Science at Brainlabs**
 
 **Bengaluru, India · Python + TypeScript · GenAI, RAG, ML, media, and developer tooling**
 
 </div>
 
-I turn ambitious ideas into complete products—from hybrid retrieval and multilingual audiobook synthesis to security automation, analytics, and native media across mobile, TV, and desktop. Across **41 repositories**, my work traces a path from algorithms and data-science notebooks to tested, documented, release-ready product systems.
+I turn ambitious ideas into complete products—from hybrid retrieval and multilingual audiobook synthesis to security automation, analytics, and native Android apps with desktop companions. Across **43 repositories**, my work traces a path from algorithms and data-science notebooks to tested, documented, release-ready product systems.
 
 ## Engineering toolkit
 
@@ -43,13 +45,24 @@ I turn ambitious ideas into complete products—from hybrid retrieval and multil
 <tr>
 <td width="50%" valign="top">
 
-### [Omniverse](https://github.com/the-geeky-couldron/omniverse)
+### [Waypoint](https://github.com/the-geeky-couldron/waypoint)
 
-A cinematic media companion across iPhone, iPad, Android, TV, Windows, macOS, and Linux. Native Apple/Android interfaces, Electron desktop, Trakt continuity, private QR pairing, platform signing, and verified releases.
+Android navigation app that draws real streets as 38 game-inspired map worlds, with spoken directions, Android Auto, and personal quests. No ads, account, or paywall.
 
-`SwiftUI` `Kotlin` `Compose` `Media3` `Electron` `AVPlayer`
+`Kotlin` `Jetpack Compose` `MapLibre` `Ferrostar`
 
 </td>
+<td width="50%" valign="top">
+
+### [Stow](https://github.com/the-geeky-couldron/stow)
+
+Offline whole-phone Android backup to USB-C, microSD, or a computer, with SHA-256 verification, byte-level resume, and desktop apps for macOS, Windows, and Linux.
+
+`Kotlin` `Jetpack Compose` `Room` `WorkManager` `Electron`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [Signalbound](https://github.com/the-geeky-couldron/signalbound)
@@ -59,8 +72,6 @@ Local-first EPUB/PDF audiobook studio with faithful extraction, checkpointed gen
 `FastAPI` `React` `TypeScript` `Gemini` `IndicF5` `FFmpeg`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [Yobitsugi](https://github.com/the-geeky-couldron/yobitsugi)
@@ -70,6 +81,8 @@ Installable security skill that orchestrates established SAST/SCA scanners, norm
 `Python` `Semgrep` `Bandit` `pip-audit` `npm audit` `ShellCheck`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [Wallmuse Studio](https://github.com/the-geeky-couldron/wallmuse-studio)
@@ -79,8 +92,6 @@ Print-ready poster compositor built from measured layouts, with optional Gemini 
 `Next.js` `React` `Canvas` `FastAPI` `Pillow` `Gemini`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [ATS Shield AI](https://github.com/the-geeky-couldron/ats-resume)
@@ -90,6 +101,8 @@ Privacy-focused resume workspace for parsing, ATS audits, vector PDFs, targeted 
 `TypeScript` `FastAPI` `Docker` `OpenAI` `Anthropic` `Gemini` `Ollama`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [Contextual RAG Chatbot](https://github.com/the-geeky-couldron/contextual-rag-chatbot)
@@ -99,8 +112,6 @@ Conversation-aware document RAG with dense/sparse retrieval, reciprocal-rank fus
 `Python` `FastAPI` `Ollama` `Qdrant` `Docker`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [Fire TV Home Helper](https://github.com/the-geeky-couldron/firetv-home-helper)
@@ -110,7 +121,9 @@ Root-aware ADB debloating plus an Android home-button redirect helper for a clea
 `Shell` `ADB` `Java` `Android`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### [Data Dashboard](https://github.com/the-geeky-couldron/data_dashboard)
 
@@ -147,11 +160,12 @@ Containerized interactive analytics workspace for exploring uploaded data with r
 ## Complete project map
 
 <details open>
-<summary><strong>Product systems, platforms and developer tools — 12 repositories</strong></summary>
+<summary><strong>Product systems, platforms and developer tools — 13 repositories</strong></summary>
 
 | Repository | Purpose | Stack / status |
 |---|---|---|
-| [omniverse](https://github.com/the-geeky-couldron/omniverse) | Cross-platform cinematic media client | Swift, Kotlin, Compose, Electron, HTML/JS, Shell · public |
+| [waypoint](https://github.com/the-geeky-couldron/waypoint) | Android navigation with game-inspired maps | Kotlin, Jetpack Compose, MapLibre, Ferrostar · public |
+| [stow](https://github.com/the-geeky-couldron/stow) | Offline whole-phone Android backup | Kotlin, Jetpack Compose, Room, WorkManager, Electron · public |
 | [signalbound](https://github.com/the-geeky-couldron/signalbound) | Multilingual audiobook production studio | Python, FastAPI, React/TS, Gemini, IndicF5, FFmpeg · public |
 | [wallmuse-studio](https://github.com/the-geeky-couldron/wallmuse-studio) | Print-ready poster compositor | Next.js, TypeScript, FastAPI, Pillow, Gemini · public |
 | [portfolio](https://github.com/the-geeky-couldron/portfolio) | Scientific ML and data portfolio | React, Vite, JavaScript, Tailwind · public |
