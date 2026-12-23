@@ -4,8 +4,8 @@
 
 ### AI systems engineer building local-first products, retrieval systems, and native experiences
 
-[![GitHub](https://img.shields.io/badge/GitHub-FiNiX--GaMmA-181717?style=for-the-badge&logo=github)](https://github.com/FiNiX-GaMmA)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/FiNiX-GaMmA/portfolio)
+[![GitHub](https://img.shields.io/badge/GitHub-the--geeky--couldron-181717?style=for-the-badge&logo=github)](https://github.com/the-geeky-couldron)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/the-geeky-couldron/portfolio)
 [![X](https://img.shields.io/badge/@AryaroopM-Connect-000000?style=for-the-badge&logo=x)](https://x.com/AryaroopM)
 
 **Bengaluru, India · Python + TypeScript · GenAI, RAG, ML, media, and developer tooling**
@@ -43,7 +43,7 @@ I turn ambitious ideas into complete products—from hybrid retrieval and multil
 <tr>
 <td width="50%" valign="top">
 
-### [Omniverse](https://github.com/FiNiX-GaMmA/omniverse)
+### [Omniverse](https://github.com/the-geeky-couldron/omniverse)
 
 A cinematic media companion across iPhone, iPad, Android, TV, Windows, macOS, and Linux. Native Apple/Android interfaces, Electron desktop, Trakt continuity, private QR pairing, platform signing, and verified releases.
 
@@ -52,7 +52,7 @@ A cinematic media companion across iPhone, iPad, Android, TV, Windows, macOS, an
 </td>
 <td width="50%" valign="top">
 
-### [Signalbound](https://github.com/FiNiX-GaMmA/signalbound)
+### [Signalbound](https://github.com/the-geeky-couldron/signalbound)
 
 Local-first EPUB/PDF audiobook studio with faithful extraction, checkpointed generation, multilingual IndicF5 or Gemini narration, and FFmpeg-authored M4B/MP3 outputs.
 
@@ -63,7 +63,7 @@ Local-first EPUB/PDF audiobook studio with faithful extraction, checkpointed gen
 <tr>
 <td width="50%" valign="top">
 
-### [Yobitsugi](https://github.com/FiNiX-GaMmA/yobitsugi)
+### [Yobitsugi](https://github.com/the-geeky-couldron/yobitsugi)
 
 Installable security skill that orchestrates established SAST/SCA scanners, normalizes findings, guides reviewed fixes, and re-scans for regressions.
 
@@ -72,7 +72,7 @@ Installable security skill that orchestrates established SAST/SCA scanners, norm
 </td>
 <td width="50%" valign="top">
 
-### [Wallmuse Studio](https://github.com/FiNiX-GaMmA/wallmuse-studio)
+### [Wallmuse Studio](https://github.com/the-geeky-couldron/wallmuse-studio)
 
 Print-ready poster compositor built from measured layouts, with optional Gemini art direction and a deterministic offline fallback.
 
@@ -83,7 +83,7 @@ Print-ready poster compositor built from measured layouts, with optional Gemini 
 <tr>
 <td width="50%" valign="top">
 
-### [ATS Shield AI](https://github.com/FiNiX-GaMmA/ats-resume)
+### [ATS Shield AI](https://github.com/the-geeky-couldron/ats-resume)
 
 Privacy-focused resume workspace for parsing, ATS audits, vector PDFs, targeted rewrites, job discovery, cover letters, and interview preparation.
 
@@ -92,7 +92,7 @@ Privacy-focused resume workspace for parsing, ATS audits, vector PDFs, targeted 
 </td>
 <td width="50%" valign="top">
 
-### [Contextual RAG Chatbot](https://github.com/FiNiX-GaMmA/contextual-rag-chatbot)
+### [Contextual RAG Chatbot](https://github.com/the-geeky-couldron/contextual-rag-chatbot)
 
 Conversation-aware document RAG with dense/sparse retrieval, reciprocal-rank fusion, optional reranking, Ollama inference, and Qdrant storage.
 
@@ -103,7 +103,7 @@ Conversation-aware document RAG with dense/sparse retrieval, reciprocal-rank fus
 <tr>
 <td width="50%" valign="top">
 
-### [Fire TV Home Helper](https://github.com/FiNiX-GaMmA/firetv-home-helper)
+### [Fire TV Home Helper](https://github.com/the-geeky-couldron/firetv-home-helper)
 
 Root-aware ADB debloating plus an Android home-button redirect helper for a cleaner, lower-telemetry Fire TV experience.
 
@@ -112,7 +112,7 @@ Root-aware ADB debloating plus an Android home-button redirect helper for a clea
 </td>
 <td width="50%" valign="top">
 
-### [Data Dashboard](https://github.com/FiNiX-GaMmA/data_dashboard)
+### [Data Dashboard](https://github.com/the-geeky-couldron/data_dashboard)
 
 Containerized interactive analytics workspace for exploring uploaded data with rich tables, summary metrics, and Plotly visualizations.
 
@@ -126,15 +126,15 @@ Containerized interactive analytics workspace for exploring uploaded data with r
 
 | Project | What it explores | Core stack |
 |---|---|---|
-| [signalbound](https://github.com/FiNiX-GaMmA/signalbound) | Multilingual book-to-audiobook production | IndicF5, Gemini, FastAPI, React, FFmpeg |
-| [wallmuse-studio](https://github.com/FiNiX-GaMmA/wallmuse-studio) | AI direction constrained by deterministic design geometry | Gemini, FastAPI, Next.js, Canvas, Pillow |
-| [ats-resume](https://github.com/FiNiX-GaMmA/ats-resume) | Provider-agnostic resume parsing, scoring and generation | OpenAI, Anthropic, Gemini, OpenRouter, Ollama, FastAPI |
-| [contextual-rag-chatbot](https://github.com/FiNiX-GaMmA/contextual-rag-chatbot) | Hybrid, conversation-aware document retrieval | Ollama, Qdrant, dense/sparse fusion, reranking |
+| [signalbound](https://github.com/the-geeky-couldron/signalbound) | Multilingual book-to-audiobook production | IndicF5, Gemini, FastAPI, React, FFmpeg |
+| [wallmuse-studio](https://github.com/the-geeky-couldron/wallmuse-studio) | AI direction constrained by deterministic design geometry | Gemini, FastAPI, Next.js, Canvas, Pillow |
+| [ats-resume](https://github.com/the-geeky-couldron/ats-resume) | Provider-agnostic resume parsing, scoring and generation | OpenAI, Anthropic, Gemini, OpenRouter, Ollama, FastAPI |
+| [contextual-rag-chatbot](https://github.com/the-geeky-couldron/contextual-rag-chatbot) | Hybrid, conversation-aware document retrieval | Ollama, Qdrant, dense/sparse fusion, reranking |
 | `rag-chatbot-hyde` · private | HyDE retrieval prototype | Google Gen AI, ChromaDB, HNSW, Pandas |
-| [local_LLM_chatbot](https://github.com/FiNiX-GaMmA/local_LLM_chatbot) | Fully local PDF question answering | LangChain, Ollama/Mistral, Chroma, Streamlit |
+| [local_LLM_chatbot](https://github.com/the-geeky-couldron/local_LLM_chatbot) | Fully local PDF question answering | LangChain, Ollama/Mistral, Chroma, Streamlit |
 | `Seo_suite` · private | Embedding-driven SEO and keyword analytics | OpenAI, Ollama, sentence-transformers, FAISS/HNSW, BigQuery |
 | `keyword_iq` · private | Keyword generation and cloud analytics | OpenAI, FAISS, Flask, Streamlit, BigQuery, Google APIs |
-| [llama2_chatbot](https://github.com/FiNiX-GaMmA/llama2_chatbot) | Split backend/frontend local chatbot | Python, Streamlit, Shell, Docker |
+| [llama2_chatbot](https://github.com/the-geeky-couldron/llama2_chatbot) | Split backend/frontend local chatbot | Python, Streamlit, Shell, Docker |
 | `docu_bot` · private | Early document-assistant service exploration | Python, Docker |
 
 ## How I approach engineering
@@ -151,17 +151,17 @@ Containerized interactive analytics workspace for exploring uploaded data with r
 
 | Repository | Purpose | Stack / status |
 |---|---|---|
-| [omniverse](https://github.com/FiNiX-GaMmA/omniverse) | Cross-platform cinematic media client | Swift, Kotlin, Compose, Electron, HTML/JS, Shell · public |
-| [signalbound](https://github.com/FiNiX-GaMmA/signalbound) | Multilingual audiobook production studio | Python, FastAPI, React/TS, Gemini, IndicF5, FFmpeg · public |
-| [wallmuse-studio](https://github.com/FiNiX-GaMmA/wallmuse-studio) | Print-ready poster compositor | Next.js, TypeScript, FastAPI, Pillow, Gemini · public |
-| [portfolio](https://github.com/FiNiX-GaMmA/portfolio) | Scientific ML and data portfolio | React, Vite, JavaScript, Tailwind · public |
-| [ats-resume](https://github.com/FiNiX-GaMmA/ats-resume) | AI resume and ATS growth workspace | TypeScript, FastAPI, Docker, multi-provider AI · public |
-| [firetv-home-helper](https://github.com/FiNiX-GaMmA/firetv-home-helper) | Fire TV debloating and home redirection | Shell, ADB, Java/Android · public |
-| [yobitsugi](https://github.com/FiNiX-GaMmA/yobitsugi) | Security-scanning assistant skill | Python, SAST/SCA integrations, PyPI, CI · public |
+| [omniverse](https://github.com/the-geeky-couldron/omniverse) | Cross-platform cinematic media client | Swift, Kotlin, Compose, Electron, HTML/JS, Shell · public |
+| [signalbound](https://github.com/the-geeky-couldron/signalbound) | Multilingual audiobook production studio | Python, FastAPI, React/TS, Gemini, IndicF5, FFmpeg · public |
+| [wallmuse-studio](https://github.com/the-geeky-couldron/wallmuse-studio) | Print-ready poster compositor | Next.js, TypeScript, FastAPI, Pillow, Gemini · public |
+| [portfolio](https://github.com/the-geeky-couldron/portfolio) | Scientific ML and data portfolio | React, Vite, JavaScript, Tailwind · public |
+| [ats-resume](https://github.com/the-geeky-couldron/ats-resume) | AI resume and ATS growth workspace | TypeScript, FastAPI, Docker, multi-provider AI · public |
+| [firetv-home-helper](https://github.com/the-geeky-couldron/firetv-home-helper) | Fire TV debloating and home redirection | Shell, ADB, Java/Android · public |
+| [yobitsugi](https://github.com/the-geeky-couldron/yobitsugi) | Security-scanning assistant skill | Python, SAST/SCA integrations, PyPI, CI · public |
 | `Seo_suite` | SEO, embedding and keyword analytics | Streamlit, OpenAI/Ollama, FAISS/HNSW, BigQuery · private |
-| [contextual-rag-chatbot](https://github.com/FiNiX-GaMmA/contextual-rag-chatbot) | Hybrid contextual document RAG | Python, FastAPI, Ollama, Qdrant, Docker · public |
+| [contextual-rag-chatbot](https://github.com/the-geeky-couldron/contextual-rag-chatbot) | Hybrid contextual document RAG | Python, FastAPI, Ollama, Qdrant, Docker · public |
 | `keyword_iq` | Keyword intelligence platform | Flask, Streamlit, OpenAI, FAISS, Google Cloud · private |
-| [data_dashboard](https://github.com/FiNiX-GaMmA/data_dashboard) | Interactive data exploration | Streamlit, Pandas, Plotly, Docker · public |
+| [data_dashboard](https://github.com/the-geeky-couldron/data_dashboard) | Interactive data exploration | Streamlit, Pandas, Plotly, Docker · public |
 | `file_sync` | File synchronization utility | Python, GitHub Actions · private |
 
 </details>
@@ -172,9 +172,9 @@ Containerized interactive analytics workspace for exploring uploaded data with r
 | Repository | Purpose | Stack / status |
 |---|---|---|
 | `rag-chatbot-hyde` | HyDE-based retrieval prototype | Google Gen AI, ChromaDB, HNSW · private |
-| [local_LLM_chatbot](https://github.com/FiNiX-GaMmA/local_LLM_chatbot) | Local PDF RAG chatbot | Streamlit, LangChain, Ollama, Chroma · public |
+| [local_LLM_chatbot](https://github.com/the-geeky-couldron/local_LLM_chatbot) | Local PDF RAG chatbot | Streamlit, LangChain, Ollama, Chroma · public |
 | `docu_bot` | Document-assistant service skeleton | Python, Docker · private |
-| [llama2_chatbot](https://github.com/FiNiX-GaMmA/llama2_chatbot) | Local chatbot with split services | Python, Streamlit, Shell, Docker · public |
+| [llama2_chatbot](https://github.com/the-geeky-couldron/llama2_chatbot) | Local chatbot with split services | Python, Streamlit, Shell, Docker · public |
 
 </details>
 
@@ -183,17 +183,17 @@ Containerized interactive analytics workspace for exploring uploaded data with r
 
 | Repository | Focus | Stack / status |
 |---|---|---|
-| [Complete-Data-Science-With-Machine-Learning-And-NLP-2024](https://github.com/FiNiX-GaMmA/Complete-Data-Science-With-Machine-Learning-And-NLP-2024) | ML/NLP course work | Jupyter/Python · public fork |
-| [ml_PySpark](https://github.com/FiNiX-GaMmA/ml_PySpark) | Distributed machine learning | PySpark, Jupyter/Python · public |
-| [kaggle_titanic_competition](https://github.com/FiNiX-GaMmA/kaggle_titanic_competition) | Kaggle classification workflow | Data-science assets · public |
-| [datasets](https://github.com/FiNiX-GaMmA/datasets) | Reusable datasets | Data assets · public |
-| [heart_diesease_ml_project](https://github.com/FiNiX-GaMmA/heart_diesease_ml_project) | Heart-disease prediction | Jupyter/Python · public |
-| [aryaroop_Data-Engineer](https://github.com/FiNiX-GaMmA/aryaroop_Data-Engineer) | Data-engineering exercises | Jupyter/Python · public |
-| [cat-image-classifier](https://github.com/FiNiX-GaMmA/cat-image-classifier) | Logistic-regression image classifier | Jupyter/Python · public |
+| [Complete-Data-Science-With-Machine-Learning-And-NLP-2024](https://github.com/the-geeky-couldron/Complete-Data-Science-With-Machine-Learning-And-NLP-2024) | ML/NLP course work | Jupyter/Python · public fork |
+| [ml_PySpark](https://github.com/the-geeky-couldron/ml_PySpark) | Distributed machine learning | PySpark, Jupyter/Python · public |
+| [kaggle_titanic_competition](https://github.com/the-geeky-couldron/kaggle_titanic_competition) | Kaggle classification workflow | Data-science assets · public |
+| [datasets](https://github.com/the-geeky-couldron/datasets) | Reusable datasets | Data assets · public |
+| [heart_diesease_ml_project](https://github.com/the-geeky-couldron/heart_diesease_ml_project) | Heart-disease prediction | Jupyter/Python · public |
+| [aryaroop_Data-Engineer](https://github.com/the-geeky-couldron/aryaroop_Data-Engineer) | Data-engineering exercises | Jupyter/Python · public |
+| [cat-image-classifier](https://github.com/the-geeky-couldron/cat-image-classifier) | Logistic-regression image classifier | Jupyter/Python · public |
 | `cardiovascular_diesease_eda_classification` | Cardiovascular EDA and classification | Jupyter/Python · private, archived |
-| [Global_terrorism-EDA_project](https://github.com/FiNiX-GaMmA/Global_terrorism-EDA_project) | Exploratory data analysis | Jupyter/Python · public |
-| [OpenDS4All](https://github.com/FiNiX-GaMmA/OpenDS4All) | Open data-science curriculum | HTML/course assets · public fork |
-| [VolGestureHand](https://github.com/FiNiX-GaMmA/VolGestureHand) | Hand-gesture volume control | Python, computer vision · public |
+| [Global_terrorism-EDA_project](https://github.com/the-geeky-couldron/Global_terrorism-EDA_project) | Exploratory data analysis | Jupyter/Python · public |
+| [OpenDS4All](https://github.com/the-geeky-couldron/OpenDS4All) | Open data-science curriculum | HTML/course assets · public fork |
+| [VolGestureHand](https://github.com/the-geeky-couldron/VolGestureHand) | Hand-gesture volume control | Python, computer vision · public |
 
 </details>
 
@@ -202,20 +202,20 @@ Containerized interactive analytics workspace for exploring uploaded data with r
 
 | Repository | Focus | Stack / status |
 |---|---|---|
-| [coding_titbits](https://github.com/FiNiX-GaMmA/coding_titbits) | Daily-use code patterns | Python · public |
-| [FiNiX-GaMmA](https://github.com/FiNiX-GaMmA/FiNiX-GaMmA) | GitHub profile source | Markdown/config · public |
+| [coding_titbits](https://github.com/the-geeky-couldron/coding_titbits) | Daily-use code patterns | Python · public |
+| [FiNiX-GaMmA](https://github.com/the-geeky-couldron/FiNiX-GaMmA) | GitHub profile source | Markdown/config · public |
 | `desktop-tutorial` | GitHub Desktop learning repository | Documentation · private |
-| [Data-Structures](https://github.com/FiNiX-GaMmA/Data-Structures) | Data-structure implementations | Python · public |
-| [Data-Structure-and-Algorithims](https://github.com/FiNiX-GaMmA/Data-Structure-and-Algorithims) | DSA practice | Java · public |
-| [PowerUser_OS](https://github.com/FiNiX-GaMmA/PowerUser_OS) | OS/power-user exploration | Jupyter Notebook · public |
-| [tic-tac-toe](https://github.com/FiNiX-GaMmA/tic-tac-toe) | Game exercise | Jupyter/Python · public |
-| [Google_kickstart.py](https://github.com/FiNiX-GaMmA/Google_kickstart.py) | Competitive-programming solutions | Python · public, archived |
-| [word-cloud](https://github.com/FiNiX-GaMmA/word-cloud) | Text-frequency visualization | Jupyter/Python · public |
-| [blind_solutions](https://github.com/FiNiX-GaMmA/blind_solutions) | Coding-problem solutions | Python · public |
-| [GUI_Based_Calc](https://github.com/FiNiX-GaMmA/GUI_Based_Calc) | GUI calculator | Jupyter/Python · public |
-| [bmi_calc](https://github.com/FiNiX-GaMmA/bmi_calc) | BMI calculator | Jupyter/Python · public |
-| [covid19info](https://github.com/FiNiX-GaMmA/covid19info) | COVID-19 information project | Early application · public |
-| [discussionForum](https://github.com/FiNiX-GaMmA/discussionForum) | Discussion-forum application | Java · public |
+| [Data-Structures](https://github.com/the-geeky-couldron/Data-Structures) | Data-structure implementations | Python · public |
+| [Data-Structure-and-Algorithims](https://github.com/the-geeky-couldron/Data-Structure-and-Algorithims) | DSA practice | Java · public |
+| [PowerUser_OS](https://github.com/the-geeky-couldron/PowerUser_OS) | OS/power-user exploration | Jupyter Notebook · public |
+| [tic-tac-toe](https://github.com/the-geeky-couldron/tic-tac-toe) | Game exercise | Jupyter/Python · public |
+| [Google_kickstart.py](https://github.com/the-geeky-couldron/Google_kickstart.py) | Competitive-programming solutions | Python · public, archived |
+| [word-cloud](https://github.com/the-geeky-couldron/word-cloud) | Text-frequency visualization | Jupyter/Python · public |
+| [blind_solutions](https://github.com/the-geeky-couldron/blind_solutions) | Coding-problem solutions | Python · public |
+| [GUI_Based_Calc](https://github.com/the-geeky-couldron/GUI_Based_Calc) | GUI calculator | Jupyter/Python · public |
+| [bmi_calc](https://github.com/the-geeky-couldron/bmi_calc) | BMI calculator | Jupyter/Python · public |
+| [covid19info](https://github.com/the-geeky-couldron/covid19info) | COVID-19 information project | Early application · public |
+| [discussionForum](https://github.com/the-geeky-couldron/discussionForum) | Discussion-forum application | Java · public |
 
 </details>
 
@@ -228,6 +228,6 @@ Containerized interactive analytics workspace for exploring uploaded data with r
 
 I am especially interested in applied AI, retrieval, local inference, developer tools, media systems, and thoughtfully engineered product experiences.
 
-[Explore all repositories](https://github.com/FiNiX-GaMmA?tab=repositories) · [Open an issue](https://github.com/FiNiX-GaMmA/FiNiX-GaMmA/issues) · [Connect on X](https://x.com/AryaroopM)
+[Explore all repositories](https://github.com/the-geeky-couldron?tab=repositories) · [Open an issue](https://github.com/the-geeky-couldron/FiNiX-GaMmA/issues) · [Connect on X](https://x.com/AryaroopM)
 
 </div>
