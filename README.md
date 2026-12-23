@@ -217,7 +217,7 @@ Containerized interactive analytics workspace for exploring uploaded data with r
 | Repository | Focus | Stack / status |
 |---|---|---|
 | [coding_titbits](https://github.com/the-geeky-couldron/coding_titbits) | Daily-use code patterns | Python · public |
-| [FiNiX-GaMmA](https://github.com/the-geeky-couldron/FiNiX-GaMmA) | GitHub profile source | Markdown/config · public |
+| [the-geeky-couldron](https://github.com/the-geeky-couldron/the-geeky-couldron) | GitHub profile source | Markdown/config · public |
 | `desktop-tutorial` | GitHub Desktop learning repository | Documentation · private |
 | [Data-Structures](https://github.com/the-geeky-couldron/Data-Structures) | Data-structure implementations | Python · public |
 | [Data-Structure-and-Algorithims](https://github.com/the-geeky-couldron/Data-Structure-and-Algorithims) | DSA practice | Java · public |
@@ -242,6 +242,6 @@ Containerized interactive analytics workspace for exploring uploaded data with r
 
 I am especially interested in applied AI, retrieval, local inference, developer tools, media systems, and thoughtfully engineered product experiences.
 
-[Explore all repositories](https://github.com/the-geeky-couldron?tab=repositories) · [Open an issue](https://github.com/the-geeky-couldron/FiNiX-GaMmA/issues) · [Connect on X](https://x.com/AryaroopM)
+[Explore all repositories](https://github.com/the-geeky-couldron?tab=repositories) · [Open an issue](https://github.com/the-geeky-couldron/the-geeky-couldron/issues) · [Connect on X](https://x.com/AryaroopM)
 
 </div>
